@@ -1,0 +1,16 @@
+KIỂM TRA MANGAVERSE 3.0 PREMIUM
+- Build .NET SDK 10.0.405: 0 lỗi, 0 cảnh báo.
+- HTTP: trang chủ, 30 sản phẩm API JSON, 30 hình JPEG trả 200, phân trang;
+  truy cập các trang Admin, XML/XSD, báo cáo HTML, trang chi tiết/vùng User.
+- Nghiệp vụ thử: nhập 5 cuốn SP001 và kiểm tra tồn kho; User thêm 4 cuốn,
+  áp dụng MANGA10, đặt đơn 115.000đ; Admin duyệt/giao/hoàn tất;
+  hóa đơn XSLT khớp tổng; thông báo và đánh dấu đã đọc; đánh giá sau khi mua,
+  Admin ẩn đánh giá; xuất XML bằng XmlSerializer; khóa User làm mất phiên
+  truy cập; sao lưu, tải và khôi phục XML; kiểm tra dữ liệu bằng XSD.
+- Chromium headless: xem trang chủ desktop 1440px và mobile 390px,
+  chuyển đủ 3 banner; không tràn ngang ở mobile guest; danh sách sản phẩm,
+  dashboard Admin.
+- Không phải kiểm thử toàn diện mọi tình huống hoặc kiểm thử trên Windows.
+  Bạn cần mở Visual Studio trên máy mình và chạy thử trước khi nộp.
+- ZIP chứa seed nguyên bản: không có tài khoản, đơn, phiếu nhập, đánh giá,
+  bản sao lưu phát sinh khi kiểm thử. Dữ liệu demo tạo lần đầu chạy.
